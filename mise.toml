@@ -1,0 +1,16 @@
+[tasks.clean]
+confirm = "Are you sure?"
+description = "Clean the project"
+run = "cargo clean"
+
+[tasks.update]
+description = "Update dependencies"
+run = "cargo update"
+
+[tasks.build]
+description = "Build the project"
+run = "cargo build --release"
+
+[tasks.run]
+description = "Run on the target device"
+run = "cargo run --release"

@@ -1,0 +1,13 @@
+[build]
+target = "thumbv6m-none-eabi"
+
+[target.thumbv6m-none-eabi]
+rustflags = [
+    "-C", "link-arg=-Tlink.x",
+]
+
+# 書き込み方法 A: elf2uf2-rs (BOOTSEL ボタンで接続)
+runner = "elf2uf2-rs -d"
+
+# 書き込み方法 B: probe-rs (picoprobe 等のデバッガ経由)
+# runner = "probe-rs run --chip RP2040"

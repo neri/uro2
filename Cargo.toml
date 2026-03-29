@@ -1,0 +1,25 @@
+[package]
+name = "uro2"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "uro2"
+test = false
+bench = false
+
+[dependencies]
+cortex-m = { version = "0.7", features = ["critical-section-single-core"] }
+cortex-m-rt = "0.7"
+panic-halt = "1.0"
+rp2040-hal = { version = "0.12", features = ["rt"] }
+rp2040-boot2 = "0.3"
+usb-device = "0.3"
+usbd-hid = "0.10"
+embedded-hal = "1.0"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+debug = false
