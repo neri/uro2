@@ -4,7 +4,7 @@ MEMORY {
     RAM   : ORIGIN = 0x20000000, LENGTH = 256K
 }
 
-/* cortex-m-rt の link.x より先に .boot2 を 0x10000000 に配置する */
+/* Place .boot2 at 0x10000000 before link.x from cortex-m-rt */
 SECTIONS {
     .boot2 ORIGIN(BOOT2) : {
         KEEP(*(.boot2));

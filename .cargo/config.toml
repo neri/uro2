@@ -6,8 +6,8 @@ rustflags = [
     "-C", "link-arg=-Tlink.x",
 ]
 
-# 書き込み方法 A: elf2uf2-rs (BOOTSEL ボタンで接続)
+# Flash method A: elf2uf2-rs (connect via BOOTSEL button)
 runner = "elf2uf2-rs -d"
 
-# 書き込み方法 B: probe-rs (picoprobe 等のデバッガ経由)
+# Flash method B: probe-rs (via debugger such as picoprobe)
 # runner = "probe-rs run --chip RP2040"
